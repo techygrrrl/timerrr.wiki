@@ -5,6 +5,11 @@ Install it with the following command:
     go install github.com/techygrrrl/timerrr@latest
 
 
+# Update to a new version
+
+To update to a new version of timerrr, [uninstall](https://github.com/techygrrrl/timerrr/wiki/Uninstalling-timerrr) the current version and reinstall a new version.
+
+
 # Usage
 
 ```text
