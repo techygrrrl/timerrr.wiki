@@ -4,6 +4,10 @@ Install it with the following command:
 
     go install github.com/techygrrrl/timerrr@latest
 
+Or a specific version:
+
+    go install github.com/techygrrrl/timerrr@0.1.2
+
 
 # Update to a new version
 
