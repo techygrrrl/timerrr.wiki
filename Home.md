@@ -1,5 +1,7 @@
 timerrr was created by [techygrrrl](https://twitch.tv/techygrrrl) as a proof-of-concept app to test out building cross-platform TUI's in Go.
 
+📝 [I wrote a blog post about building timerrr](https://blog.techygrrrl.stream/cross-platform-tui-cli-go-lang).
+
 Install with the following command:
 
     go install github.com/techygrrrl/timerrr@latest
