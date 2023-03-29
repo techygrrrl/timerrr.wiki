@@ -8,6 +8,7 @@ Or a specific version:
 
     go install github.com/techygrrrl/timerrr@0.1.2
 
+You can see [all available versions here](https://github.com/techygrrrl/timerrr/releases).
 
 # Update to a new version
 
