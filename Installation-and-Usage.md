@@ -1,13 +1,11 @@
-# Installation and Usage
-
-## Install
+# Install
 
 Install it with the following command:
 
     go install github.com/techygrrrl/timerrr@latest
 
 
-## Usage
+# Usage
 
 ```text
 timerrr help
@@ -26,14 +24,14 @@ Flags:
 Use "timerrr [command] --help" for more information about a command.
 ```
 
-### timerrr
+## timerrr
 
 The root command `timerrr` will display a table view. This is to choose a timer that has already been made. To create a new one, see [add](#timerrr-add).
 
 <img width="700" alt="image" src="https://user-images.githubusercontent.com/88961088/228444421-4e00a984-7a54-45a2-8997-3042a67292d5.png">
 
 
-### timerrr add
+## timerrr add
 
 Add a timer with `timerrr add`. 
 
@@ -51,9 +49,7 @@ Flags:
 <img width="700" alt="image" src="https://user-images.githubusercontent.com/88961088/228443570-ba2195bf-d064-4c89-843c-c3abaca29fc4.png">
 
 
-
-
-### timerrr start
+## timerrr start
 
 The `start` command is for starting a one-off timerrr without saving it.
 
