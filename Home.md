@@ -6,6 +6,7 @@ Install with the following command:
 
     go install github.com/techygrrrl/timerrr@latest
 
+See a detailed [Installation and Usage Guide](https://github.com/techygrrrl/timerrr/wiki/Installation-and-Usage).
 
 <img src="https://github.com/techygrrrl/timerrr/raw/main/screenshots/cmd_timerrr.png" width="800" />
 
